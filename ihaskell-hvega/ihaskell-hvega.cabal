@@ -22,7 +22,7 @@ library
   hs-source-dirs:      src
   exposed-modules:     IHaskell.Display.Hvega
   build-depends:       base >= 4.7 && < 5
-                     , aeson >= 0.11 && < 2.3
+                     , aeson >= 0.11 && < 2.4
                      , hvega < 0.13
                      , ihaskell >= 0.10 && < 0.14
                      , text >= 1.2 && < 2.2
