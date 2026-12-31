@@ -4,7 +4,7 @@ For the latest version of this document, please see
 ## 0.12.0.8
 
 Bump to support containers version 0.8 (only needed if building the
-tests).
+tests) and aeson version 2.3.
 
 ## 0.12.0.7
 
